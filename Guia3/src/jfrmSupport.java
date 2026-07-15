@@ -9,7 +9,7 @@ import javax.swing.JOptionPane;
 
 /**
  *
- * @author LABORATORIO
+ * @author fabian
  */
 public class jfrmSupport extends javax.swing.JFrame {
 
